@@ -58,7 +58,7 @@ export default async function ProductsPage() {
 - Dashboards, user-specific data, admin panels.  
 
 **Example (App Router)**
-\`\`\`tsx
+```
 // app/dashboard/page.tsx
 
 import { cookies } from 'next/headers';
@@ -79,7 +79,7 @@ export default async function DashboardPage() {
     </main>
   );
 }
-\`\`\`
+```
 
 ---
 
@@ -93,7 +93,7 @@ export default async function DashboardPage() {
 - Blogs, docs, marketing pages.  
 
 **Example**
-\`\`\`tsx
+```
 // app/blog/[slug]/page.tsx
 
 type Props = {
@@ -120,7 +120,7 @@ export default async function BlogPost({ params }: Props) {
     </article>
   );
 }
-\`\`\`
+```
 
 ---
 
@@ -134,7 +134,7 @@ export default async function BlogPost({ params }: Props) {
 - Product catalogs, blogs, news websites.  
 
 **Example**
-\`\`\`tsx
+```tsx
 // app/products/[id]/page.tsx
 
 type Props = {
@@ -160,7 +160,7 @@ export default async function ProductPage({ params }: Props) {
     </div>
   );
 }
-\`\`\`
+```
 
 ---
 
@@ -175,7 +175,7 @@ export default async function ProductPage({ params }: Props) {
 - SEO is not a priority.  
 
 **Example**
-\`\`\`tsx
+```tsx
 'use client';
 
 import useSWR from 'swr';
@@ -190,7 +190,7 @@ export default function Dashboard() {
 
   return <div>Welcome {data.name}</div>;
 }
-\`\`\`
+```
 
 ---
 
