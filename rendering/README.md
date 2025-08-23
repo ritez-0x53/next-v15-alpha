@@ -24,7 +24,7 @@ Each section includes **what it is**, **when to use it**, and an **example**.
 - For reducing bundle size and improving performance.  
 
 **Example**
-```
+```tsx
 // app/products/page.tsx
 
 export default async function ProductsPage() {
@@ -58,7 +58,7 @@ export default async function ProductsPage() {
 - Dashboards, user-specific data, admin panels.  
 
 **Example (App Router)**
-```
+```tsx
 // app/dashboard/page.tsx
 
 import { cookies } from 'next/headers';
@@ -93,7 +93,7 @@ export default async function DashboardPage() {
 - Blogs, docs, marketing pages.  
 
 **Example**
-```
+```tsx
 // app/blog/[slug]/page.tsx
 
 type Props = {
