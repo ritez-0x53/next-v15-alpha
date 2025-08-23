@@ -24,7 +24,7 @@ Each section includes **what it is**, **when to use it**, and an **example**.
 - For reducing bundle size and improving performance.  
 
 **Example**
-\`\`\`tsx
+```
 // app/products/page.tsx
 
 export default async function ProductsPage() {
@@ -44,7 +44,7 @@ export default async function ProductsPage() {
     </div>
   );
 }
-\`\`\`
+```
 
 ---
 
